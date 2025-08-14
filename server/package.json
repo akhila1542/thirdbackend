@@ -1,0 +1,14 @@
+{
+  "name": "todoproject",
+  "version": "1.0.0",
+  "description": "github git backend",
+  "main": "app.js",
+  "scripts": {
+   "start":"node app.js"
+  },
+  "keywords": [
+    "backend"
+  ],
+  "author": "Akhila",
+  "license": "ISC"
+}
